@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
-  "versionCode": 12,
-  "file": "https://github.com/RESQCT/deathdoc-android/releases/download/v0.1.11-12/deathdoc-0.1.11-12.apk",
-  "mirror": "https://raw.githubusercontent.com/RESQCT/deathdoc-android/main/apk/deathdoc-0.1.11-12.apk",
-  "copy": "https://kfezhkniwpeixpdmhzsa.supabase.co/storage/v1/object/public/pm-app/deathdoc-0.1.11-12.apk",
-  "size": 33634570,
-  "sha256": "e12c916733f8757810c545b82cd3505968933d895ee9f16a6596907136e30de7",
-  "released": "2026-11-25T09:00:28.071Z",
-  "notes": "Death Certificates can have photographs, as post-mortem reports do: up to 4 go in the certificate's PDF, on a page after the certificate."
+  "version": "0.1.12",
+  "versionCode": 13,
+  "file": "https://github.com/RESQCT/deathdoc-android/releases/download/v0.1.12-13/deathdoc-0.1.12-13.apk",
+  "mirror": "https://raw.githubusercontent.com/RESQCT/deathdoc-android/main/apk/deathdoc-0.1.12-13.apk",
+  "copy": "https://kfezhkniwpeixpdmhzsa.supabase.co/storage/v1/object/public/pm-app/deathdoc-0.1.12-13.apk",
+  "size": 33636710,
+  "sha256": "eb4ba79b03500b8940710a382aac5ffe0f8fa61f362105069011ab3c74b7499b",
+  "released": "2026-12-20T05:19:18.423Z",
+  "notes": "Any vet can finalise a report for the Signing Veterinarian named on it; Dr. before the vet's name under the signature."
 }
